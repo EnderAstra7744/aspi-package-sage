@@ -1,0 +1,7 @@
+publisher=EnderAstra / AstraSage
+category=dev
+language=C (native)
+short.en=Coding buddy with a pixel frog
+short.tr=Piksel kurbağalı kodlama arkadaşı
+long.en=Froggy is a coding assistant for AstraSageOS (a native C program) in the style of an AI chat app: chat, projects and plugins on the left, a Terminal and Console at the bottom, your history on the right. It lists and reads your files, writes example programs, runs AST commands, looks things up on Wikipedia when you allow it and remembers what you teach it. It asks first: "Her zaman" or "Sadece Bu Sefer".
+long.tr=Froggy, AstraSageOS için yapay zeka sohbet uygulamaları tarzında bir kodlama yardımcısı (yerel C programı): solda sohbet, projeler ve eklentiler, altta Terminal ve Konsol, sağda geçmişin. Dosyalarını listeler ve okur, örnek program yazar, AST komutları çalıştırır, izin verirsen Vikipedi'den bakar ve ona öğrettiklerini hatırlar. Önce sorar: "Her zaman" ya da "Sadece Bu Sefer".

@@ -1,0 +1,7 @@
+publisher=NetSurf Project
+category=internet
+language=C (native)
+short.en=Small, fast web browser
+short.tr=Küçük ve hızlı web tarayıcısı
+long.en=NetSurf is a lightweight, free web browser with its own HTML and CSS engine, written in C. This is the AstraSageOS port: it shows web pages over HTTP and HTTPS through the built-in TLS 1.2 client. Early version: no JavaScript, no downloads, no forms that need POST.
+long.tr=NetSurf, kendi HTML ve CSS motoruna sahip, C ile yazılmış hafif ve özgür bir web tarayıcısıdır. Bu, AstraSageOS portu: web sayfalarını HTTP üzerinden gösterir ve yerleşik TLS 1.2 istemcisiyle HTTPS'i gösterir. Erken sürüm: JavaScript yok, indirme yok, POST isteyen formlar yok.

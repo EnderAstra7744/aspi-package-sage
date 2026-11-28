@@ -1,0 +1,7 @@
+publisher=EnderAstra / AstraSage
+category=tools
+language=C (native)
+short.en=Archive manager: zip, tar, gz, xz, bz2 and more
+short.tr=Arşiv yöneticisi: zip, tar, gz, xz, bz2 ve dahası
+long.en=AsPackX opens, extracts and creates archives in a WinRAR-style window: ZIP, ASPI, TAR, TAR.GZ, TAR.XZ, TAR.BZ2, GZ, XZ and BZ2. Archive and file limit: 256 KiB. 7z, zst, rar, iso and cab are not supported yet.
+long.tr=AsPackX, WinRAR tarzı bir pencerede arşivleri açar, çıkarır ve oluşturur: ZIP, ASPI, TAR, TAR.GZ, TAR.XZ, TAR.BZ2, GZ, XZ ve BZ2. Arşiv ve dosya sınırı: 256 KiB. 7z, zst, rar, iso ve cab henüz desteklenmiyor.
